@@ -8,6 +8,7 @@ DSA
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Shakti123553/leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0066-plus-one](https://github.com/Shakti123553/leetcode/tree/main/0066-plus-one/) | Easy |
+| [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0441-arranging-coins](https://github.com/Shakti123553/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/Shakti123553/leetcode/tree/main/0509-fibonacci-number/) | Easy |
 ## Dynamic Programming
@@ -27,6 +28,7 @@ DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Shakti123553/leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0441-arranging-coins](https://github.com/Shakti123553/leetcode/tree/main/0441-arranging-coins/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -39,6 +41,7 @@ DSA
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shakti123553/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0169-majority-element](https://github.com/Shakti123553/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Shakti123553/leetcode/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Shakti123553/leetcode/tree/main/0283-move-zeroes/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -79,12 +82,14 @@ DSA
 | [0169-majority-element](https://github.com/Shakti123553/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Shakti123553/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Shakti123553/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Shakti123553/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Shakti123553/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Shakti123553/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,4 +102,8 @@ DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Shakti123553/leetcode/tree/main/0169-majority-element/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
