@@ -115,4 +115,5 @@ DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0577-employee-bonus](https://github.com/Shakti123553/leetcode/tree/main/0577-employee-bonus/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/Shakti123553/leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
