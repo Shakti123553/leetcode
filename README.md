@@ -8,6 +8,7 @@ DSA
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Shakti123553/leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0066-plus-one](https://github.com/Shakti123553/leetcode/tree/main/0066-plus-one/) | Easy |
+| [0172-factorial-trailing-zeroes](https://github.com/Shakti123553/leetcode/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0441-arranging-coins](https://github.com/Shakti123553/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/Shakti123553/leetcode/tree/main/0509-fibonacci-number/) | Easy |
