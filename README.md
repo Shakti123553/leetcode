@@ -10,6 +10,7 @@ DSA
 | [0066-plus-one](https://github.com/Shakti123553/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/Shakti123553/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/Shakti123553/leetcode/tree/main/0172-factorial-trailing-zeroes/) | Medium |
+| [0258-add-digits](https://github.com/Shakti123553/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/Shakti123553/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0441-arranging-coins](https://github.com/Shakti123553/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/Shakti123553/leetcode/tree/main/0509-fibonacci-number/) | Easy |
@@ -122,4 +123,12 @@ DSA
 | [0584-find-customer-referee](https://github.com/Shakti123553/leetcode/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/Shakti123553/leetcode/tree/main/0595-big-countries/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Shakti123553/leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/Shakti123553/leetcode/tree/main/0258-add-digits/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/Shakti123553/leetcode/tree/main/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
